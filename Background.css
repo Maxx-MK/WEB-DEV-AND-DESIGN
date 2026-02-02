@@ -1,0 +1,58 @@
+/* Apply background image to the whole page */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; /* remove default margin so background spans full width */
+  background-color: #fdf6f0;
+  color: #333;
+}
+
+h1, h2 {
+  color: #6b4226;
+}
+
+img {
+  display: block;
+  margin: 10px auto;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: #6b4226;
+  margin: 20px 0;
+}
+
+a {
+  color: #6b4226;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* Hero Section Styles */
+.hero-section {
+  background-image: url('images/coffee_overview.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 500px; /* adjust height as needed */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-text {
+  background-color: rgba(0, 0, 0, 0.5); /* adds contrast for readability */
+  padding: 20px;
+  border-radius: 10px;
+}
